@@ -1,0 +1,10 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+.env
+.aws/
+*.pem
+*.key
+.vscode/
+.DS_Store
